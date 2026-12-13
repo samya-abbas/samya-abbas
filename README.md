@@ -1,34 +1,145 @@
-👋 Hi, I’m @Samya
+Hi, I'm Samya Abbas 👋
 
-— I’m a passionate and focused career-switcher, transitioning from a background in medicine into the world of backend development. I bring with me a strong work ethic, problem-solving mindset, and an eagerness to build efficient, real-world web applications. My main tech stack includes Python and Django, and I’ve been steadily enhancing my skills with practical, self-driven projects—one line of code at a time.
+Chief Technology Officer | Software Engineer | Building ServiceHunt
 
-— My learning journey is shaped by consistent hands-on practice, AI-assisted exploration, and building ambitious full-stack applications. From developing a YouTube-style video streaming platform to designing a custom payment gateway system, I’m always looking for ways to turn theoretical knowledge into robust, user-friendly tools.
+Based in Uganda 🇺🇬
 
-— Here are some key skills and technologies I’ve been working with:
+I am the CTO at Ruraara Tech Empire Limited, leading software
+architecture, product engineering and technology strategy.
 
-Backend Development: Python, Django, REST APIs
+My journey began in medicine and evolved into software engineering.
+Today, I build digital platforms and explore how technology can
+solve complex, real-world problems across Africa.
 
-Frontend Foundations: HTML, CSS, JavaScript
+I remain a hands-on engineer who enjoys understanding how systems
+work, why they fail and how to make them better.
 
-Tools: Git, GitHub, Linux CLI, ChatGPT, VS Code
+---
 
-Database Design: SQLite, MySQL (basic)
+🚀 Currently Building
 
-Testing & Debugging: Unittest, (Pytest coming soon!)
+ServiceHunt
 
-Learning Focus Areas: System design, secure payments, advanced Django
+A digital marketplace bringing together products, services, jobs,
+events, offers and video-driven commerce.
 
-— Recent Projects Include:
+As CTO, I lead the technical development of the platform across
+web and mobile applications.
 
-🎥 Video Player Platform – Custom-built with Django, featuring user engagement tools (likes, views, comments, favorites) and advanced video control UI
+My engineering priorities include:
 
-💳 Payment Gateway System – Currently designing Phase 2: secure architecture, vault, and transaction modeling
+- Scalable backend architecture
+- API design and development
+- Transaction reliability and data consistency
+- Database performance and caching
+- Adaptive video delivery
+- Mobile money and payment integrations
+- Application security
+- Infrastructure reliability and observability
 
-— My strengths lie in clarity, discipline, and curiosity. I’m driven by a desire to solve real-world problems, create seamless digital experiences, and grow into a backend engineer who can own complex systems end-to-end.
+[Website](https://servicehunt.africa) •
+[Google Play](https://play.google.com/store/apps/details?id=com.servicehunt.africa) •
+[App Store](https://apps.apple.com/us/app/servicehunt/id6812983266)
 
-I’m currently open to opportunities in backend development, open-source contributions, or internships to apply my skills in a team setting and keep learning.
+---
 
-📧 Contact: sumoabbas@gamil.com
-🌍 Location: Uganda / Entebbe
-😄 Pronouns: She/Her
-⚡ Fun fact: I used to save lives with medicine—now I’m building systems that power digital ones.
+🛠️ Technology Stack
+
+| Area | Technologies |
+|------|--------------|
+| Languages | Python, JavaScript, SQL |
+| Backend | Django, Django REST Framework |
+| Frontend | React, HTML, CSS |
+| Databases | MySQL, SQLite |
+| Caching | Redis |
+| Infrastructure | Linux, Cloudflare |
+| Development | Git, GitHub, VS Code |
+
+---
+
+🏗️ Selected Projects
+
+ServiceHunt
+Multi-platform digital marketplace built for African markets.
+
+[Explore ServiceHunt](https://servicehunt.africa)
+
+Agenda 2063 Academy
+Digital learning and certification platform supporting
+Africa's continental development agenda.
+
+[Explore Academy](https://a2063.ac)
+
+Partnerships for Development
+Digital platform supporting institutional collaboration
+and development partnerships.
+
+[Explore Platform](https://p4d.ac)
+
+ Eco Stove PAYGO
+IoT-enabled pay-as-you-go technology supporting
+access to clean cooking solutions.
+
+---
+
+🧠 Engineering Interests
+
+I am particularly interested in:
+
+- Distributed Systems
+- Event-Driven Architecture
+- Transactional Outbox Pattern
+- Idempotency and Eventual Consistency
+- Site Reliability Engineering
+- Database Internals
+- System Design
+- Network and Application Performance
+- Financial Technology
+- Internet of Things
+
+---
+
+🔬 Currently Exploring
+
+- OpenTelemetry and distributed tracing
+- eBPF and system-level observability
+- Kubernetes and container orchestration
+- NATS JetStream and message brokers
+- Policy as Code
+- AI-assisted software engineering
+
+---
+
+💭 Engineering Philosophy
+
+I believe in understanding the problem before choosing
+the technology, designing for failure, measuring performance
+and introducing complexity only when the system requires it.
+
+Building for African markets means considering connectivity,
+data consumption, device limitations, affordability and
+accessibility from the beginning.
+
+---
+
+ 🌍 Beyond Engineering
+
+My background in medicine continues to influence how I
+approach engineering through diagnosis, evidence-based
+decision-making and systematic problem-solving.
+
+I am passionate about lifelong learning, knowledge sharing
+and building technology that expands economic opportunities.
+
+---
+
+ 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/samya-abbas/)
+- [ServiceHunt](https://servicehunt.africa)
+- [Ruraara Tech Empire](https://tech.ruraaraempire.com)
+
+---
+
+Most of my current commercial engineering work is maintained
+in private repositories.
